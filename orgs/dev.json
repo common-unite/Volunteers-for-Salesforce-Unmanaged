@@ -12,6 +12,7 @@
       "enableNewProfileUI": true
     },
     "securitySettings": {
+      "enableGraphQLApiForGuestUsers": false,
       "enableAdminLoginAsAnyUser": true,
       "sessionSettings": {
         "forceRelogin": false
